@@ -352,3 +352,25 @@ anything you build on it, even when it is only used over a network. Parts come f
 (GPL-3.0-or-later, `components/esp_sdr`). Thanks to [esp-sdr-zephyr](https://github.com/cyber-murmel/esp-sdr-zephyr),
 the port this project started from. See each file's SPDX header and [third_party/README.md](third_party/README.md).
 The dev board photo `docs/img/devkitc-1.jpg` is Espressif's ([esp-dev-kits](https://github.com/espressif/esp-dev-kits), Apache-2.0).
+
+<!-- wadi-donate -->
+## Поддержать разработку
+
+Все программные продукты, инженерные калькуляторы и утилиты предоставляются бесплатно. Если проект оказался полезен, вы можете поддержать его дальнейшее развитие добровольным взносом.
+
+**Поддержать через Т-Банк**
+
+<a href=".github/donate-qr.png"><img src=".github/donate-qr.png" alt="QR-код для поддержки разработки через Т-Банк" width="220"></a>
+
+Отсканируйте этот QR-код в вашем банковском приложении. [Открыть QR-код](.github/donate-qr.png).
+
+100 ₽ · 300 ₽ · 500 ₽ · 1000 ₽ · Любая сумма
+
+Добровольно · Безвозмездно · Без обязательств
+
+Средства направляются на развитие проектов, разработку новых инструментов, тестирование, поддержку и обновление программного обеспечения.
+
+Перечисление средств не является оплатой товаров, работ, услуг или программных лицензий и не предусматривает встречных обязательств.
+
+**Спасибо за поддержку!**
+<!-- /wadi-donate -->
